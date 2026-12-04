@@ -1,6 +1,6 @@
 {
+  "type": "module",
   "dependencies": {
-    "pg-boss": "^12.40.1",
-    "type": "module"
+    "pg-boss": "^12.41.0"
   }
 }
